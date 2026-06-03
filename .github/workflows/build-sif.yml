@@ -26,7 +26,7 @@ jobs:
 
     env:
       APPTAINER_CACHEDIR: ${{ github.workspace }}/.apptainer/cache
-      APPTAINER_TMPDIR: ${{ runner.temp }}/apptainer-tmp
+      APPTAINER_TMPDIR: /tmp/apptainer-tmp
       APPTAINER_DOCKER_USERNAME: $oauthtoken
       APPTAINER_DOCKER_PASSWORD: ${{ secrets.NGC_API_KEY }}
 
