@@ -1,0 +1,5 @@
+*.sif
+*.sif.sha256
+.apptainer/
+.singularity/
+tmp/
